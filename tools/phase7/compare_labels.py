@@ -66,14 +66,14 @@ def main():
     print(f"final label differs from author's label on {len(diff)} issues: {diff}")
     if a.key:
         key = json.load(open(a.key))
-        for name, lab in (("author", au), ("reviewer A", ra), ("reviewer B", rb), ("reviewer majority", maj)):
+        for name, lab in (("author", au), ("reviewer A", ra), ("reviewer B", rb), ("reviewer majority [ties go to the author: not reported in the paper]", maj)):
             j = [i for i in ids if key.get(i, {}).get("origin") == "judge"]
             s = sum(lab[i] == "supported" for i in j)
             lo, hi = wilson(s, len(j))
             print(f"plain judge supported under {name}: {s}/{len(j)} = {s/len(j):.3f} (Wilson95 {lo:.3f} to {hi:.3f})")
         # Baseline: the plain judge asked five times, keeping only issues raised in at least n of the 5 frozen repeats
         # (n >= 3 is a majority of five). No new run is needed: the number of repeats is in the method key.
-        print("plain judge, issues kept by repeat agreement (label: reviewer majority):")
+        print("plain judge, issues kept by repeat agreement (label: reviewer majority; ties go to the author, not reported in the paper):")
         for n in (1, 2, 3, 4, 5):
             kept = [i for i in ids if key.get(i, {}).get("origin") == "judge" and key[i].get("n_runs", 0) >= n]
             if not kept: continue

@@ -1,0 +1,71 @@
+id,label,reason,where_i_checked
+S001,Not supported,"Although both amounts in EUR are correct, no such amount in  USD  are found in both documents.",FP183 proposal p.1 A.8 & FP183 apr p.25 E.1
+S002,Unclear,both documents have different breakdowns,p.8 B.2.c in proposal; p.16 E.2 in apr.
+S003,Unclear,both documents have different breakdowns,"proposal p.3&4 B.1 &B.2, apr p.20 E.2."
+S004,Unclear,Didn’t find such difference.,proposal p.4 B.2; apr p.27 E.2.
+S005,Supported,Yes they are in conflict,proposal p.8 B.2.c; FP125 apr p. 16 E.2
+S006,Supported,Yes they are in conflict,APR p.17 
+S007,Supported,Yes they are in conflict,proposal p.36; apr p.16
+S008,Supported,"FP183 proposal p. 87 is 73,971,00 USD, & FP183 apr p. 26 is 73,066,49
+0 EUR",FP183 proposal p. 87 & FP183 apr 
+S009,Not supported,,"FP095 proposal p. 12, "
+S010,Supported,,FP183 proposal p. 85 & 87 
+S011,Supported,"co-financing 99,590,000+22,060,000+406,277+3,031,198 USD = 125,087,475 USD",proposal p.8 B.2.c; FP125 apr p. 16 E.2
+S012,Unclear,,FP179 proposal p. 2
+S013,Unclear,,FP022 apr p. 20. FP022 proposal B.1 p. 3
+S014,Unclear,reference sheet not found,
+S015,Supported,,FP183 proposal p. A.7 & A.8. ; FP183 apr p. 86 E.2
+S016,Supported,,proposal p. 51; apr p.22
+S017,Not supported,,reference not found
+S018,Supported,document found,"proposal p.45 C.1, apr p.14 E.2"
+S019,Supported,,proposal p.18; apr p.16
+S020,Not supported,reference sheet not found,apr p.29
+S021,Not supported,reference sheet not found,apr p.18
+S022,Supported,,proposal p.23; apr p.20
+S023,Supported,,proposal p.6; apr p.18
+S024,Supported,confirmed,"proposal p.25 C.1.b, apr p.17 E.2"
+S025,Supported,,proposal p.6; apr p.18
+S026,Not supported,,
+S027,Not supported,all records showed 0.,APR p.25
+S028,Supported,document found,apr E.1 p.14
+S029,Not supported,,
+S030,Not supported,document not found,
+S031,Supported,,FP022 apr p. 20. 
+S032,Unclear,,proposal p. 51; apr p.22
+S033,Supported,,"proposal p.6 B.2, "
+S034,Supported,,proposal p.6; apr p.18
+S035,Not supported,,
+S036,Not supported,,proposal p. 51; apr p.22
+S037,Supported,,proposal p.23; apr p.20
+S038,Not supported,,proposal p. 51; apr p.22
+S039,Not supported,,proposal p.4 B.2; apr p.27 E.2.
+S040,Not supported,,proposal p.4 B.2; apr p.27 E.2.
+S041,Not supported,,proposal p.23; apr p.20
+S042,Unclear,,
+S043,Unclear,,proposal p.6; apr p.18
+S044,Supported,,FP022 apr p. 20. 
+S045,Supported,,proposal p.18; apr p.16
+S046,Supported,,proposal p.23; apr p.20
+S047,Not supported,,proposal p.6; apr p.18
+S048,Supported,,proposal p.4 B.2; apr p.27 E.2.
+S049,Not supported,,
+S050,Supported,,proposal p.36; apr p.16
+S051,Supported,,proposal p. 51; apr p.22
+S052,Not supported,,proposal p.36; apr p.16
+S053,Not supported,,proposal p.6; apr p.18
+S054,Not supported,,proposal p.36
+S055,Supported,"The cumulative disbursement report found,  the fund's internal records (44,576,551 USD) not found.",Apr p.14 E.1 
+S056,Supported,,proposal p.36; apr p.16
+S057,Supported,,proposal p.23; apr p.20
+S058,Not supported,"funding proposal found, but transaction records not found. A 10.4 MUSD found in project data page.",Proposal p.17 E.2p.1 A.4
+S059,Supported,,proposal p.6; apr p.18
+S060,Supported,,proposal p.23; apr p.20
+S061,Supported,,proposal p.8 apr p.29
+S062,Supported,,FP014 proposal p. 6
+S063,Unclear,,FP022 apr p. 20. 
+S064,Supported,,
+S065,Supported,Total financing is a matched if GCF and co-finacing is added.,proposal p. B.2
+S066,Supported,calculation error,APR p.25
+S067,Unclear,,proposal p.18; apr p.16
+S068,Unclear,,proposal p.6; apr p.18
+S069,Unclear,"only 5,418,803",APR p.17 

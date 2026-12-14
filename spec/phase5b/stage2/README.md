@@ -7,5 +7,5 @@ Order of events: run (`results/stage2_results.json`), merge flags into 69 issues
 author labels saved and hashed (`labels/`), then the method key opened (`results/stage2_method_key.json`),
 report computed (`results/stage2_report.txt`).
 
-Labels are author labels from one reader. No accuracy claim is made. Source PDFs and extracted text are not included.
+The labels in `labels/` are the author's, from one reader. Two independent reviewers later labelled the same issues (`independent/`, comparison in `results/stage2_independent_comparison.txt`); the labellers disagree widely and no accuracy claim is made. Source PDFs and extracted text are not included.
 Known gap: the reference sheets list IATI records without award end dates (issue S014 was labelled Unclear for that reason).
