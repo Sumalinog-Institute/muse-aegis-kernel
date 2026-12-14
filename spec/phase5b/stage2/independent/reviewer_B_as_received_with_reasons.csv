@@ -1,0 +1,72 @@
+id,label,reason,where_i_checked
+S069,Not supported,"Although both amounts in EUR are correct, no such amount in  USD  are found in both documents.",proposal p1 A.8 & apr p25 E.1
+S068,Unclear,both documents have different breakdowns,proposal p11 B.2.C; apr p16 E.2
+S067,Unclear,both documents have different breakdowns,"proposal p3&4 B.1 &B.2, apr p20 E.2."
+S066,Unclear,No difference ,proposal p4 B.2; apr p27 E.2.
+S065,Supported,Does not match,proposal p8 B.2.c; apr p. 16 E.2
+S064,Supported,Does not match,proposal p88
+S063,Supported,Does not match,proposal p6 B.1. & p8-9 B.2. ; apr p.22
+S062,Supported,"68.780 − 19.00= 49.78
+14.00 + 9.00 + 15.00=38",proposal p6-7
+S061,Not supported,both documents have different breakdowns,apr p29; proposal p7 
+S060,Supported,complete,apr p22
+S059,Supported,"co-financing 99,590,000+22,060,000+406,277+3,031,198 = 125,087,475",proposal p8 B.2.c; FP125 apr p16 E.2
+S058,Unclear,incomplete information,proposal p5 &25; apr p3
+S057,Not supported,,apr p22
+S056,Supported,complete,apr p18; proposal p38
+S055,Unclear,No records,apr p16 
+S054,Unclear,"7,800,719.19 are not provided 
+in the attached documents",proposal p3 & p16; apr p1
+S053,Not supported,,apr p20
+S052,Unclear,reference sheet not found,apr p18 
+S051,unclear,incomplete information,apr p24; proposal p54
+S050,Not supported,both co-financers actually appear in the original proposal's financing table,proposal p38; apr p8
+S049,Unclear,reference sheet not found,apr p22; proposal p6 
+S048,Supported,confirmed,"proposal p.8, p21 &p60; apr p.29"
+S047,unclear,inccomplete document,apr p20
+S046,Supported,confirmed,"proposal p23, apr p.20"
+S045,Not supported,Does not match,proposal p8; apr p16
+S044,Not supported,Does not match,apr p6 & p22
+S043,Not supported,all records showed 0.,apr p25
+S042,Supported,document found,apr p14
+S041,Not supported,IATI records not attached,apr p22 
+S040,Unclear,cannot be verified,apr p28
+S039,Unclear,cannot be verified,apr p29 
+S038,Not supported,does not misrepresent the numbers ,apr p24; proposal p49 &p54
+S037,Not supported,not an inconsistency,apr p22; proposal p25
+S036,Supported,confirmed ,apr p24
+S035,Not supported,,
+S034,Not supported,,proposal p51; apr p22
+S033,Supported,,proposal p23; apr p20
+S032,Not supported,,proposal p51; apr p22
+S031,Not supported,,proposal p4; apr p27
+S030,Not supported,,proposal p4; apr p27
+S029,Not supported,,proposal p23; apr p20
+S028,Unclear,,
+S027,Unclear,,proposal p6; apr 18
+S026,Supported,,apr p.20. 
+S025,Supported,,proposal p18; apr p16
+S024,Supported,,proposal p23; apr p20
+S023,Not supported,,proposal p6; apr p18
+S022,Supported,,proposal p4; apr p27
+S021,Not supported,,
+S020,Supported,,proposal p36; apr p16
+S019,Supported,,proposal p51; apr p22
+S018,Not supported,,proposal p36; apr p16
+S017,Not supported,,proposal p6; apr p18
+S016,Not supported,,proposal p36
+S015,Supported,,apr p14
+S014,Supported,,proposal p36; apr p16
+S013,Supported,,proposal p23; apr p20
+S012,Not supported,,proposal p17
+S011,Supported,,proposal p6; apr p18
+S010,Supported,,proposal p23; apr p20
+S009,Supported,,proposal p8 apr p29
+S008,Supported,,proposal p6
+S007,Unclear,,apr p20. 
+S006,Supported,,
+S005,Supported,,
+S004,Supported,,
+S003,Unclear,,
+S002,Unclear,,
+S001,Unclear,,

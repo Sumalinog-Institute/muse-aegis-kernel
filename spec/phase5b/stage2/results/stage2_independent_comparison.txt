@@ -1,0 +1,17 @@
+issues compared: 69
+reviewer A vs reviewer B: agreement 0.449, kappa 0.144, n=69
+author vs reviewer A: agreement 0.536, kappa 0.133, n=69
+author vs reviewer B: agreement 0.420, kappa 0.051, n=69
+reviewers disagree on 38 issues (author tie-break): ['S001', 'S004', 'S007', 'S009', 'S012', 'S013', 'S014', 'S016', 'S018', 'S020', 'S023', 'S026', 'S027', 'S028', 'S031', 'S032', 'S034', 'S036', 'S037', 'S039', 'S040', 'S042', 'S043', 'S044', 'S045', 'S047', 'S049', 'S050', 'S051', 'S052', 'S054', 'S055', 'S057', 'S058', 'S061', 'S063', 'S066', 'S069']
+final label differs from author's label on 11 issues: ['S002', 'S003', 'S011', 'S017', 'S021', 'S025', 'S029', 'S041', 'S053', 'S067', 'S068']
+plain judge supported under author: 57/68 = 0.838 (Wilson95 0.733 to 0.907)
+plain judge supported under reviewer A: 35/68 = 0.515 (Wilson95 0.398 to 0.629)
+plain judge supported under reviewer B: 28/68 = 0.412 (Wilson95 0.303 to 0.530)
+plain judge supported under reviewer majority [ties go to the author: not reported in the paper]: 51/68 = 0.750 (Wilson95 0.636 to 0.838)
+plain judge, issues kept by repeat agreement (label: reviewer majority; ties go to the author, not reported in the paper):
+  raised in >= 1 of 5 repeats: 68 issues, supported 51 = 0.750 (Wilson95 0.636 to 0.838)
+  raised in >= 2 of 5 repeats: 43 issues, supported 35 = 0.814 (Wilson95 0.674 to 0.903)
+  raised in >= 3 of 5 repeats: 37 issues, supported 30 = 0.811 (Wilson95 0.658 to 0.905)
+  raised in >= 4 of 5 repeats: 36 issues, supported 29 = 0.806 (Wilson95 0.650 to 0.902)
+  raised in >= 5 of 5 repeats: 29 issues, supported 25 = 0.862 (Wilson95 0.694 to 0.945)
+pipeline issues: 1; labels (majority): ['not supported']
